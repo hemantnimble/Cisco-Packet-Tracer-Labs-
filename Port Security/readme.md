@@ -4,7 +4,7 @@
 Secure switch access ports so that only specific, known devices can connect. Bind each port to the MAC address of its PC, then test what happens when an unauthorized device is connected (port violation).
 
 ## Topology
-![Topology](topology.png)
+![Topology](portsec.png)
 
 ## Devices
 | Device | Model | Role |
